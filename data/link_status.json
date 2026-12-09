@@ -54,11 +54,6 @@
   "reason": "posting still reachable",
   "state": "alive"
  },
- "https://himalayas.app/companies/welo-global/jobs/project-coordinator-generative-ai-data-operations?utm_source=api": {
-  "checked": "2026-12-08",
-  "reason": "HTTP 403, blocked",
-  "state": "unknown"
- },
  "https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Tallahassee-FL/New-Grad-GIS-Analyst-I_R-32164-1": {
   "checked": "2026-12-07",
   "reason": "HTTP 429, blocked",
@@ -149,11 +144,6 @@
   "reason": "posting still reachable",
   "state": "alive"
  },
- "https://job-boards.greenhouse.io/natera/jobs/6220100004": {
-  "checked": "2026-12-08",
-  "reason": "posting still reachable",
-  "state": "alive"
- },
  "https://job-boards.greenhouse.io/natera/jobs/6229298004": {
   "checked": "2026-12-08",
   "reason": "posting still reachable",
@@ -209,11 +199,6 @@
   "reason": "posting still reachable",
   "state": "alive"
  },
- "https://job-boards.greenhouse.io/natera/jobs/6266803004": {
-  "checked": "2026-12-08",
-  "reason": "posting still reachable",
-  "state": "alive"
- },
  "https://job-boards.greenhouse.io/natera/jobs/6268212004": {
   "checked": "2026-12-06",
   "reason": "posting still reachable",
@@ -231,6 +216,11 @@
  },
  "https://job-boards.greenhouse.io/natera/jobs/6277418004": {
   "checked": "2026-12-08",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://job-boards.greenhouse.io/natera/jobs/6279967004": {
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
@@ -261,6 +251,11 @@
  },
  "https://job-boards.greenhouse.io/realchemistry/jobs/5458526008": {
   "checked": "2026-12-08",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://job-boards.greenhouse.io/realchemistry/jobs/5468233008": {
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
@@ -529,6 +524,11 @@
   "reason": "posting still reachable",
   "state": "alive"
  },
+ "https://jobs.ashbyhq.com/benchling/76fd6ef4-7b35-4985-8eb4-5f5e004824eb": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
  "https://jobs.ashbyhq.com/benchling/89a58a83-82ee-4d9f-8d9d-a8056af04531": {
   "checked": "2026-12-07",
   "reason": "posting still reachable",
@@ -545,11 +545,6 @@
   "state": "alive"
  },
  "https://jobs.ashbyhq.com/benchling/ad3970dc-1dc5-4cb7-b0f0-2adcfeda19ce": {
-  "checked": "2026-12-06",
-  "reason": "posting still reachable",
-  "state": "alive"
- },
- "https://jobs.ashbyhq.com/benchling/b5e3ec26-f2cc-437f-901d-c7ad459bad35": {
   "checked": "2026-12-06",
   "reason": "posting still reachable",
   "state": "alive"
@@ -670,17 +665,17 @@
   "state": "alive"
  },
  "https://jobs.lever.co/sierraclub/125bb29e-8d84-4d6c-a812-9872cd7495fd": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
  "https://jobs.lever.co/sierraclub/280b701b-da9a-46e1-a652-a3221e03b62f": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
  "https://jobs.lever.co/sierraclub/4e5d36b2-79dd-4dbb-8ca8-d6d690eb290c": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
@@ -814,11 +809,6 @@
   "reason": "posting still reachable",
   "state": "alive"
  },
- "https://jobs.lever.co/veeva/ab585a9c-1126-48e2-b4c8-51e808ba5504": {
-  "checked": "2026-12-07",
-  "reason": "posting still reachable",
-  "state": "alive"
- },
  "https://jobs.lever.co/veeva/ae310551-4c21-4c6e-aec5-05da7e29c0e0": {
   "checked": "2026-12-07",
   "reason": "posting still reachable",
@@ -914,36 +904,6 @@
   "reason": "posting still reachable",
   "state": "alive"
  },
- "https://jobs.smartrecruiters.com/eurofins/744000164779482": {
-  "checked": "2026-12-07",
-  "reason": "posting still reachable",
-  "state": "alive"
- },
- "https://jobs.smartrecruiters.com/eurofins/744000164780649": {
-  "checked": "2026-12-07",
-  "reason": "posting still reachable",
-  "state": "alive"
- },
- "https://jobs.smartrecruiters.com/eurofins/744000164817938": {
-  "checked": "2026-12-07",
-  "reason": "posting still reachable",
-  "state": "alive"
- },
- "https://jobs.smartrecruiters.com/eurofins/744000164912071": {
-  "checked": "2026-12-07",
-  "reason": "posting still reachable",
-  "state": "alive"
- },
- "https://jobs.smartrecruiters.com/eurofins/744000164958569": {
-  "checked": "2026-12-08",
-  "reason": "posting still reachable",
-  "state": "alive"
- },
- "https://jobs.smartrecruiters.com/eurofins/744000164958629": {
-  "checked": "2026-12-08",
-  "reason": "posting still reachable",
-  "state": "alive"
- },
  "https://jobs.smartrecruiters.com/eurofins/744000164972269": {
   "checked": "2026-12-08",
   "reason": "posting still reachable",
@@ -1000,22 +960,17 @@
   "state": "alive"
  },
  "https://jobs.smartrecruiters.com/eurofins/744000165184800": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
  "https://jobs.smartrecruiters.com/eurofins/744000165217289": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
  "https://jobs.smartrecruiters.com/eurofins/744000165338099": {
-  "checked": "2026-12-05",
-  "reason": "posting still reachable",
-  "state": "alive"
- },
- "https://jobs.smartrecruiters.com/eurofins/744000165369169": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
@@ -1050,11 +1005,6 @@
   "state": "alive"
  },
  "https://jobs.smartrecruiters.com/eurofins/744000165846220": {
-  "checked": "2026-12-08",
-  "reason": "posting still reachable",
-  "state": "alive"
- },
- "https://jobs.smartrecruiters.com/eurofins/744000165862798": {
   "checked": "2026-12-08",
   "reason": "posting still reachable",
   "state": "alive"
@@ -1094,8 +1044,113 @@
   "reason": "posting still reachable",
   "state": "alive"
  },
+ "https://jobs.smartrecruiters.com/eurofins/744000166037749": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://jobs.smartrecruiters.com/eurofins/744000166039079": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://jobs.smartrecruiters.com/eurofins/744000166041742": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://jobs.smartrecruiters.com/eurofins/744000166046217": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://jobs.smartrecruiters.com/eurofins/744000166053334": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://jobs.smartrecruiters.com/eurofins/744000166063230": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://jobs.smartrecruiters.com/eurofins/744000166063698": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://jobs.smartrecruiters.com/eurofins/744000166065445": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://jobs.smartrecruiters.com/eurofins/744000166066159": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://jobs.smartrecruiters.com/eurofins/744000166082929": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://jobs.smartrecruiters.com/eurofins/744000166214740": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://jobs.smartrecruiters.com/eurofins/744000166220625": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://jobs.smartrecruiters.com/eurofins/744000166221890": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://jobs.smartrecruiters.com/eurofins/744000166222369": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://jobs.smartrecruiters.com/eurofins/744000166222525": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://jobs.smartrecruiters.com/eurofins/744000166222539": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://jobs.smartrecruiters.com/eurofins/744000166223349": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://jobs.smartrecruiters.com/eurofins/744000166223859": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://jobs.smartrecruiters.com/eurofins/744000166242494": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://jobs.smartrecruiters.com/eurofins/744000166248069": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://jobs.smartrecruiters.com/eurofins/744000166296319": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
  "https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers/job/Vancouver-Canada/Early-Career-Environmental-Data-Manager_JR102890": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-09",
   "reason": "HTTP 429, blocked",
   "state": "unknown"
  },
@@ -1104,13 +1159,73 @@
   "reason": "posting still reachable",
   "state": "alive"
  },
- "https://www.arbeitnow.ch/jobs/companies/canonical-managed-posts/graduate-recruitment-analyst-zurich-98754": {
-  "checked": "2026-12-05",
+ "https://stripe.com/jobs/search?gh_jid=8458015": {
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
- "https://www.arbeitnow.co.uk/jobs/companies/anthropic/applied-ai-engineer-beneficial-deployments-clinical-development-rare-and-neglected-diseases-london-234048": {
-  "checked": "2026-12-07",
+ "https://www.arbeitnow.ch/jobs/companies/adaptyv/bioengineer-binding-assays-lausanne-121775": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://www.arbeitnow.ch/jobs/companies/adaptyv/bioengineer-protein-characterization-lausanne-252846": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-research-associate-developability-lausanne-37954": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-research-associate-dna-molecular-biology-lausanne-264561": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-research-associate-enzyme-assays-lausanne-401866": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-technician-research-associate-protein-expression-purification-lausanne-452125": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://www.arbeitnow.ch/jobs/companies/canonical-managed-posts/graduate-recruitment-analyst-zurich-98754": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://www.arbeitnow.ch/jobs/companies/complemedia-ag/blattmacher-in-grafiker-in-st-gallen-132057": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://www.arbeitnow.co.uk/jobs/companies/adaptyv/bioengineer-binding-assays-london-414893": {
+  "checked": "2026-12-09",
+  "reason": "HTTP 403, blocked",
+  "state": "unknown"
+ },
+ "https://www.arbeitnow.co.uk/jobs/companies/adaptyv/bioengineer-protein-characterization-london-2939": {
+  "checked": "2026-12-09",
+  "reason": "HTTP 403, blocked",
+  "state": "unknown"
+ },
+ "https://www.arbeitnow.co.uk/jobs/companies/adaptyv/lab-technician-research-associate-dna-molecular-biology-london-354479": {
+  "checked": "2026-12-09",
+  "reason": "HTTP 403, blocked",
+  "state": "unknown"
+ },
+ "https://www.arbeitnow.co.uk/jobs/companies/adaptyv/lab-technician-research-associate-protein-expression-purification-london-135808": {
+  "checked": "2026-12-09",
+  "reason": "HTTP 403, blocked",
+  "state": "unknown"
+ },
+ "https://www.arbeitnow.co.uk/jobs/companies/anthropic/research-engineer-rl-scaling-science-london-171085": {
+  "checked": "2026-12-09",
   "reason": "HTTP 403, blocked",
   "state": "unknown"
  },
@@ -1121,6 +1236,11 @@
  },
  "https://www.arbeitnow.co.uk/jobs/companies/artificial-societies/growth-engineer-london-38053": {
   "checked": "2026-12-08",
+  "reason": "HTTP 403, blocked",
+  "state": "unknown"
+ },
+ "https://www.arbeitnow.co.uk/jobs/companies/attio/sales-development-representative-london-31234": {
+  "checked": "2026-12-09",
   "reason": "HTTP 403, blocked",
   "state": "unknown"
  },
@@ -1144,23 +1264,23 @@
   "reason": "HTTP 403, blocked",
   "state": "unknown"
  },
- "https://www.arbeitnow.co.uk/jobs/companies/claimsorted/special-projects-talent-london-381536": {
-  "checked": "2026-12-08",
+ "https://www.arbeitnow.co.uk/jobs/companies/condukt/founding-gtm-associate-london-361593": {
+  "checked": "2026-12-09",
   "reason": "HTTP 403, blocked",
   "state": "unknown"
  },
- "https://www.arbeitnow.co.uk/jobs/companies/clearscoretechnologylimited/data-analyst-london-84027": {
-  "checked": "2026-12-06",
+ "https://www.arbeitnow.co.uk/jobs/companies/elastic/public-sector-partner-manager-48102": {
+  "checked": "2026-12-09",
   "reason": "HTTP 403, blocked",
   "state": "unknown"
  },
- "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-sales-development-representative-iberia-325667": {
-  "checked": "2026-12-08",
+ "https://www.arbeitnow.co.uk/jobs/companies/hubber-limited/founders-associate-london-376920": {
+  "checked": "2026-12-09",
   "reason": "HTTP 403, blocked",
   "state": "unknown"
  },
- "https://www.arbeitnow.co.uk/jobs/companies/form3/product-manager-uk-emerging-payments-234075": {
-  "checked": "2026-12-07",
+ "https://www.arbeitnow.co.uk/jobs/companies/intercom/technical-recruiter-12-month-ftc-london-108283": {
+  "checked": "2026-12-09",
   "reason": "HTTP 403, blocked",
   "state": "unknown"
  },
@@ -1169,8 +1289,8 @@
   "reason": "HTTP 403, blocked",
   "state": "unknown"
  },
- "https://www.arbeitnow.co.uk/jobs/companies/langchain/sales-development-representative-london-emea-241431": {
-  "checked": "2026-12-07",
+ "https://www.arbeitnow.co.uk/jobs/companies/legora/gtm-manager-mid-market-london-297642": {
+  "checked": "2026-12-09",
   "reason": "HTTP 403, blocked",
   "state": "unknown"
  },
@@ -1179,18 +1299,13 @@
   "reason": "HTTP 403, blocked",
   "state": "unknown"
  },
- "https://www.arbeitnow.co.uk/jobs/companies/nearform/tech-lead-423041": {
-  "checked": "2026-12-07",
-  "reason": "HTTP 403, blocked",
-  "state": "unknown"
- },
  "https://www.arbeitnow.co.uk/jobs/companies/novidea/revops-london-34172": {
   "checked": "2026-12-08",
   "reason": "HTTP 403, blocked",
   "state": "unknown"
  },
- "https://www.arbeitnow.co.uk/jobs/companies/oliver/content-strategist-ai-copy-lead-london-151286": {
-  "checked": "2026-12-08",
+ "https://www.arbeitnow.co.uk/jobs/companies/okta/solutions-engineer-auth0-london-70502": {
+  "checked": "2026-12-09",
   "reason": "HTTP 403, blocked",
   "state": "unknown"
  },
@@ -1199,50 +1314,20 @@
   "reason": "HTTP 403, blocked",
   "state": "unknown"
  },
- "https://www.arbeitnow.co.uk/jobs/companies/openai/sales-manager-startups-uki-london-19843": {
-  "checked": "2026-12-06",
-  "reason": "HTTP 403, blocked",
-  "state": "unknown"
- },
- "https://www.arbeitnow.co.uk/jobs/companies/redis/sales-development-representative-german-speaking-london-417182": {
-  "checked": "2026-12-07",
-  "reason": "HTTP 403, blocked",
-  "state": "unknown"
- },
- "https://www.arbeitnow.co.uk/jobs/companies/referralsuseonly/public-sector-partner-manager-231408": {
-  "checked": "2026-12-07",
-  "reason": "HTTP 403, blocked",
-  "state": "unknown"
- },
  "https://www.arbeitnow.co.uk/jobs/companies/relationrx/research-engineer-london-121463": {
   "checked": "2026-12-08",
   "reason": "HTTP 403, blocked",
   "state": "unknown"
  },
- "https://www.arbeitnow.co.uk/jobs/companies/ryftpay/financial-crime-operations-analyst-manchester-126571": {
-  "checked": "2026-12-06",
+ "https://www.arbeitnow.co.uk/jobs/companies/sonyinteractiveentertainmentglobal/data-scientist-forecasting-london-188185": {
+  "checked": "2026-12-09",
   "reason": "HTTP 403, blocked",
   "state": "unknown"
  },
- "https://www.arbeitnow.co.uk/jobs/companies/sosafe/founding-sales-development-representative-uki-london-232265": {
-  "checked": "2026-12-06",
+ "https://www.arbeitnow.co.uk/jobs/companies/sonyinteractiveentertainmentglobal/lead-data-engineer-london-117025": {
+  "checked": "2026-12-09",
   "reason": "HTTP 403, blocked",
   "state": "unknown"
- },
- "https://www.arbeitnow.co.uk/jobs/companies/ultralytics/enterprise-sdr-london-293047": {
-  "checked": "2026-12-08",
-  "reason": "HTTP 403, blocked",
-  "state": "unknown"
- },
- "https://www.arbeitnow.com/jobs/companies/1komma5grad/data-bi-analyst-operations-hamburg-396672": {
-  "checked": "2026-12-07",
-  "reason": "posting still reachable",
-  "state": "alive"
- },
- "https://www.arbeitnow.com/jobs/companies/1komma5grad/working-student-customer-experience-growth-berlin-319842": {
-  "checked": "2026-12-07",
-  "reason": "posting still reachable",
-  "state": "alive"
  },
  "https://www.arbeitnow.com/jobs/companies/almedia/growth-lead-berlin-7243": {
   "checked": "2026-12-07",
@@ -1259,28 +1344,63 @@
   "reason": "posting still reachable",
   "state": "alive"
  },
- "https://www.arbeitnow.com/jobs/companies/esri/product-engineer-ii-3d-reality-mapping-stuttgart-24293": {
-  "checked": "2026-12-06",
+ "https://www.arbeitnow.com/jobs/companies/cortea-ai/talent-acquisition-partner-berlin-450341": {
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
- "https://www.arbeitnow.com/jobs/companies/intercom/staff-product-engineer-berlin-420875": {
-  "checked": "2026-12-07",
+ "https://www.arbeitnow.com/jobs/companies/draxon-gmbh/business-development-manager-start-asap-munich-262000": {
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
- "https://www.arbeitnow.com/jobs/companies/intrinsicrobotics/forward-deployed-robotics-application-engineer-munich-231041": {
-  "checked": "2026-12-06",
+ "https://www.arbeitnow.com/jobs/companies/hubber-limited/expansion-manager-dach-berlin-40172": {
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
- "https://www.arbeitnow.com/jobs/companies/meinunterricht/werkstudentin-growth-sales-marketing-berlin-499633": {
-  "checked": "2026-12-07",
+ "https://www.arbeitnow.com/jobs/companies/intercom/technical-recruiter-12-month-ftc-berlin-48773": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://www.arbeitnow.com/jobs/companies/melotech/data-scientist-berlin-183085": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://www.arbeitnow.com/jobs/companies/melotech/growth-manager-berlin-187865": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://www.arbeitnow.com/jobs/companies/melotech/organic-growth-lead-berlin-55768": {
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
  "https://www.arbeitnow.com/jobs/companies/mymoneymatters/remote-strategic-partnerships-lead-280261": {
   "checked": "2026-12-08",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://www.arbeitnow.com/jobs/companies/peec-ai/talent-acquisition-specialist-gtm-business-berlin-59768": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://www.arbeitnow.com/jobs/companies/peec-ai/talent-acquisition-specialist-product-engineering-berlin-203795": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/finance-lead-munich-124270": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/lab-technician-munich-68358": {
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
@@ -1294,23 +1414,13 @@
   "reason": "posting still reachable",
   "state": "alive"
  },
- "https://www.arbeitnow.com/jobs/companies/xsolla/product-manager-quest-platform-berlin-germany-124927": {
-  "checked": "2026-12-07",
-  "reason": "posting still reachable",
-  "state": "alive"
- },
- "https://www.arbeitnow.fr/jobs/companies/agence-du-numerique-en-sante/stagiaire-data-analyst-reporting-automatisation-h-f-paris-104423": {
-  "checked": "2026-12-05",
-  "reason": "posting still reachable",
-  "state": "alive"
- },
  "https://www.arbeitnow.fr/jobs/companies/arago/electronics-engineer-paris-312639": {
   "checked": "2026-12-06",
   "reason": "posting still reachable",
   "state": "alive"
  },
  "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/graduate-recruitment-analyst-lyon-485663": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
@@ -1324,13 +1434,8 @@
   "reason": "posting still reachable",
   "state": "alive"
  },
- "https://www.arbeitnow.fr/jobs/companies/docebo/business-development-representative-paris-374382": {
-  "checked": "2026-12-06",
-  "reason": "posting still reachable",
-  "state": "alive"
- },
- "https://www.arbeitnow.fr/jobs/companies/hexa/field-application-engineer-paris-110938": {
-  "checked": "2026-12-08",
+ "https://www.arbeitnow.fr/jobs/companies/hubber-limited/expansion-manager-paris-23429": {
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
@@ -1345,7 +1450,7 @@
   "state": "alive"
  },
  "https://www.arbeitnow.fr/jobs/companies/mistralai/partner-success-manager-gsi-paris-399809": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
@@ -1355,7 +1460,7 @@
   "state": "alive"
  },
  "https://www.arbeitnow.fr/jobs/companies/mistralai/scaled-success-manager-paris-473590": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
@@ -1380,7 +1485,7 @@
   "state": "alive"
  },
  "https://www.arbeitnow.fr/jobs/companies/symrise/responsable-controle-qualite-berric-76329": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
@@ -1390,12 +1495,12 @@
   "state": "alive"
  },
  "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/graduate-recruitment-analyst-rotterdam-437813": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
  "https://www.arbeitnow.nl/jobs/companies/checkoutcom/bdr-talent-programme-amsterdam-470774": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
@@ -1405,7 +1510,7 @@
   "state": "alive"
  },
  "https://www.arbeitnow.nl/jobs/companies/igh/medior-data-engineer-utrecht-137954": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
@@ -1434,6 +1539,11 @@
   "reason": "posting still reachable",
   "state": "alive"
  },
+ "https://www.arbeitnow.nl/jobs/companies/surfly/forward-deployed-engineer-customer-experience-ai-amsterdam-2545": {
+  "checked": "2026-12-09",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
  "https://www.arbeitnow.nl/jobs/companies/unive/data-analist-heerenveen-173425": {
   "checked": "2026-12-08",
   "reason": "posting still reachable",
@@ -1446,6 +1556,11 @@
  },
  "https://www.arbeitnow.nl/jobs/companies/unive/data-engineer-zwolle-137594": {
   "checked": "2026-12-08",
+  "reason": "posting still reachable",
+  "state": "alive"
+ },
+ "https://www.arbeitnow.nl/jobs/companies/wppmedia/data-scientist-eindhoven-199255": {
+  "checked": "2026-12-09",
   "reason": "posting still reachable",
   "state": "alive"
  },
